@@ -1,0 +1,9 @@
+msal
+openai
+pydantic
+python-dotenv
+pywin32; platform_system == "Windows"
+pyyaml
+requests
+rich
+pytest

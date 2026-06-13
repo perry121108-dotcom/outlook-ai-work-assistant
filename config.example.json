@@ -1,0 +1,47 @@
+{
+  "azure": {
+    "client_id": "YOUR_AZURE_APP_CLIENT_ID",
+    "tenant_id": "YOUR_AZURE_TENANT_ID"
+  },
+  "settings": {
+    "followup_days": 2,
+    "sent_scan_days": 14,
+    "inbox_scan_hours": 26,
+    "timezone": "Taipei Standard Time",
+    "summary_to": "",
+    "auto_create_events": true,
+    "apply_categories_to_outlook": true
+  },
+  "categories": [
+    {
+      "name": "Urgent",
+      "color": "preset0",
+      "keywords": ["urgent", "asap", "deadline", "important"],
+      "senders": []
+    },
+    {
+      "name": "Meeting",
+      "color": "preset7",
+      "keywords": ["meeting", "invite", "teams", "zoom", "schedule"],
+      "senders": []
+    },
+    {
+      "name": "Action Required",
+      "color": "preset3",
+      "keywords": ["action required", "please review", "approval", "confirm"],
+      "senders": []
+    },
+    {
+      "name": "Finance",
+      "color": "preset4",
+      "keywords": ["invoice", "quotation", "payment", "receipt"],
+      "senders": []
+    },
+    {
+      "name": "Newsletter",
+      "color": "preset9",
+      "keywords": ["newsletter", "notification"],
+      "senders": ["no-reply", "noreply", "donotreply", "notifications"]
+    }
+  ]
+}

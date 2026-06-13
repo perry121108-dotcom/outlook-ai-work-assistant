@@ -1,0 +1,9 @@
+pywin32
+python-dotenv
+pydantic
+pyyaml
+rich
+pytest
+openai
+msal
+requests
